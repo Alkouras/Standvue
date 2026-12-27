@@ -54,6 +54,10 @@ The full guide is in the ZIP as a PDF, and inside Panora under **Guide**.
 
 Found a problem or missing something? [Open an issue](https://github.com/alkouras/panora/issues). Please leave out company data, ticket texts and API tokens.
 
+## Support Panora
+
+Panora is free, and I make it in my spare time. If it saved you a little of yours, you can [☕ buy me a coffee](https://paypal.me/alkissavva). It opens PayPal, and you choose the amount.
+
 ## Licence
 
 Panora is free to use, at home and at work, and you may share unchanged copies. See [LICENSE.txt](LICENSE.txt). The source code isn't published.
